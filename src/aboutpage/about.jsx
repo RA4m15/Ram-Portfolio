@@ -99,7 +99,7 @@ const education = [
 
 const About = () => {
     return (
-        <div className="w-full min-h-screen bg-gray-900 text-white pt-24 pb-20 px-4 overflow-hidden">
+        <div className="w-full min-h-screen bg-gray-900 text-white pt-32 pb-20 px-4 overflow-hidden">
             <div className="max-w-screen-xl mx-auto">
                 {/* ═══ Header ═══ */}
                 <motion.div
@@ -158,7 +158,7 @@ const About = () => {
                                         <info.icon className="w-4 h-4 text-blue-400" />
                                     </div>
                                     <div>
-                                        <p className="text-gray-500 text-xs uppercase tracking-wider">{info.label}</p>
+                                        <p className="text-gray-400 text-xs uppercase tracking-wider">{info.label}</p>
                                         <p className="text-gray-200 text-sm font-medium">{info.value}</p>
                                     </div>
                                 </motion.div>

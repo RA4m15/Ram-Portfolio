@@ -228,7 +228,8 @@ const MidContents = () => {
                                 </button>
                             </a>
                             <a
-                                href="#"
+                                href="/Raam_Bhandarkar_CV.png"
+                                download="Raam_Bhandarkar_CV.png"
                                 className="px-8 py-3 bg-gray-800 hover:bg-gray-700 border border-gray-700 rounded-lg font-semibold transition-all flex items-center gap-2"
                             >
                                 Download CV <Download className="w-4 h-4" />

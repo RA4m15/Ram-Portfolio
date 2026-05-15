@@ -27,7 +27,7 @@ const certifications = [
     {
         title: 'C++ Essentials 1',
         issuer: 'Cisco Networking Academy',
-        date: '2023',
+        date: '2025',
         description:
             'Comprehensive certification covering fundamentals of C++ programming including data types, control structures, functions, arrays, and object-oriented basics.',
         credentialUrl: 'https://www.netacad.com/profile?tab=badges',
@@ -38,7 +38,7 @@ const certifications = [
     {
         title: 'C++ Essentials 2',
         issuer: 'Cisco Networking Academy',
-        date: '2023',
+        date: '2025',
         description:
             'Advanced C++ certification covering object-oriented programming, inheritance, polymorphism, templates, STL containers, exception handling, and file I/O.',
         credentialUrl: 'https://www.netacad.com/profile?tab=badges',
@@ -49,7 +49,7 @@ const certifications = [
     {
         title: 'Introduction to Modern AI',
         issuer: 'Cisco Networking Academy',
-        date: '2023',
+        date: '2025',
         description:
             'Foundational certification in artificial intelligence concepts including machine learning, neural networks, NLP, computer vision, and ethical AI practices.',
         credentialUrl: 'https://www.netacad.com/profile?tab=badges',

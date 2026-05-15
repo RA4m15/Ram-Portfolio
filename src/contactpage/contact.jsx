@@ -100,10 +100,10 @@ const Contact = () => {
 
     const inputClasses = (field) =>
         `w-full bg-gray-800/50 border ${focusedField === field ? 'border-blue-500/60 shadow-lg shadow-blue-500/5' : 'border-gray-700/50'
-        } rounded-xl px-4 py-3 text-white placeholder-gray-500 outline-none transition-all duration-300`;
+        } rounded-xl px-4 py-3 text-white placeholder-gray-400 outline-none transition-all duration-300`;
 
     return (
-        <div id="contact" className="w-full min-h-screen bg-gray-900 text-white pt-24 pb-20 px-4 overflow-hidden">
+        <div id="contact" className="w-full min-h-screen bg-gray-900 text-white pt-32 pb-20 px-4 overflow-hidden">
             {/* Ambient glow */}
             <div className="fixed top-1/2 left-0 w-[400px] h-[400px] bg-blue-600/5 rounded-full blur-3xl pointer-events-none" />
             <div className="fixed bottom-0 right-0 w-[400px] h-[400px] bg-purple-600/5 rounded-full blur-3xl pointer-events-none" />
